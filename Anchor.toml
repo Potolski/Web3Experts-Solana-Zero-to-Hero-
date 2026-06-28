@@ -1,0 +1,21 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+counter = "2tgc8ELeuYUSEBMQhtPfUfAWUoaPBx1czdmukwpy7ooy"
+
+[programs.devnet]
+counter = "2tgc8ELeuYUSEBMQhtPfUfAWUoaPBx1czdmukwpy7ooy"
+
+[provider]
+cluster = "devnet"
+wallet = ".secrets/deployer.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]
