@@ -10,3 +10,6 @@ test-ledger
 # Secrets — never commit the deployer keypair / raw private key
 .secrets/
 pk
+
+# Local-only bounty brief
+instructions.md
