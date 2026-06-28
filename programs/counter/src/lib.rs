@@ -18,4 +18,8 @@ pub mod counter {
     pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
         initialize::handler(ctx)
     }
+
+    pub fn increment(ctx: Context<Increment>) -> Result<()> {
+        increment::handler(ctx)
+    }
 }
